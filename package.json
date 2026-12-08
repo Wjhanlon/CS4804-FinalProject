@@ -1,0 +1,33 @@
+{
+  "name": "cs4804-final-project",
+  "version": "1.0.0",
+  "description": "Final Project - Interactive Data Visualization  \r ===",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Wjhanlon/CS4804-FinalProject.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Wjhanlon/CS4804-FinalProject/issues"
+  },
+  "homepage": "https://github.com/Wjhanlon/CS4804-FinalProject#readme",
+  "private": true,
+  "dependencies": {
+    "d3": "^7.9.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "vite": "^7.3.8"
+  }
+}
