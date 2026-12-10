@@ -8,17 +8,38 @@ export default function CompareSongs() {
     const firstSong = songs.find((song) => song.id === firstSongID);
     const secondSong = songs.find((song) => song.id === secondSongID);
 
+    function randomizeSong(currentSongID, onChange) {
+        const availableSongs = songs.filter((song) => song.id !== currentSongID);
+        const randomSong = availableSongs[Math.floor(Math.random() * availableSongs.length)];
+
+        onChange(randomSong.id);
+    }
+
     function songPicker(label, value, onChange) {
         return (
             <label className="song-picker">
                 {label}
-                <select value={value} onChange={(event) => onChange(event.target.value)}>
-                    {songs.map((song) => (
-                        <option key={song.id} value={song.id}>
-                            {song.title} - {song.artist}
-                        </option>
-                    ))}
-                </select>
+                <div className="song-picker-controls">
+                    <select
+                        value={value}
+                        onChange={(event) => onChange(event.target.value)}
+                    >
+                        {songs.map((song) => (
+                            <option key={song.id} value={song.id}>
+                                {song.title} - {song.artist}
+                            </option>
+                        ))}
+                    </select>
+
+                    <button
+                        type="button"
+                        className="randomize-button"
+                        onClick={() => randomizeSong(value, onChange)}
+                        title="Choose a random song"
+                    >
+                        <span aria-hidden="true">↻</span>
+                    </button>
+                </div>
             </label>
         );
     }
