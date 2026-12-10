@@ -1,0 +1,3582 @@
+{
+"0001_12step": {
+"source": "search",
+"year": 2005
+},
+"0003_6foot7foot": {
+"source": "search",
+"year": 2010
+},
+"0004_abc": {
+"source": "both",
+"year": 1970
+},
+"0005_again": {
+"source": "search",
+"year": 2009
+},
+"0006_aint2proud2beg": {
+"source": "search",
+"year": 1991
+},
+"0008_america": {
+"source": "search",
+"year": 1984
+},
+"0009_americanmusic": {
+"source": "both",
+"year": 1991
+},
+"0010_andjusticeforall": {
+"source": "id",
+"year": 1988
+},
+"0011_areyouexperienced": {
+"source": "search",
+"year": 1967
+},
+"0012_aroundtheworld": {
+"source": "search",
+"year": 1996
+},
+"0013_athingaboutyou": {
+"source": "search",
+"year": 1981
+},
+"0014_babaoriley": {
+"source": "search",
+"year": 1971
+},
+"0015_babygotback": {
+"source": "search",
+"year": 1992
+},
+"0017_badromance": {
+"source": "search",
+"year": 2009
+},
+"0018_bassdownlow": {
+"source": "search",
+"year": 2010
+},
+"0020_becauseofyou": {
+"source": "both",
+"year": 2007
+},
+"0021_better": {
+"source": "search",
+"year": 2006
+},
+"0022_betteroffalone": {
+"source": "search",
+"year": 1999
+},
+"0023_bewareoftheboys": {
+"source": "search",
+"year": 2002
+},
+"0024_billionaire": {
+"source": "both",
+"year": 2010
+},
+"0026_blackandyellow": {
+"source": "search",
+"year": 2010
+},
+"0027_blackened": {
+"source": "id",
+"year": 1988
+},
+"0028_blackmagic": {
+"source": "search",
+"year": 2002
+},
+"0030_bodymovin": {
+"source": "search",
+"year": 1998
+},
+"0032_boomboompow": {
+"source": "search",
+"year": 2004
+},
+"0035_boyfriend": {
+"source": "both",
+"year": 2012
+},
+"0036_breakingthegirl": {
+"source": "both",
+"year": 1991
+},
+"0037_breakyourheart": {
+"source": "search",
+"year": 2009
+},
+"0038_bringmetolife": {
+"source": "both",
+"year": 2002
+},
+"0039_bulletproof": {
+"source": "search",
+"year": 2009
+},
+"0040_bustamove": {
+"source": "search",
+"year": 1989
+},
+"0041_calabria": {
+"source": "search",
+"year": 2007
+},
+"0042_callme": {
+"source": "search",
+"year": 1994
+},
+"0043_callmemaybe": {
+"source": "search",
+"year": 2011
+},
+"0044_cameraeye": {
+"source": "search",
+"year": 1981
+},
+"0045_cantgetyou": {
+"source": "search",
+"year": 2001
+},
+"0046_castlesmadeofsand": {
+"source": "both",
+"year": 1967
+},
+"0047_chinacatsunflower": {
+"source": "search",
+"year": 1970
+},
+"0048_chingaling": {
+"source": "search",
+"year": 2008
+},
+"0049_closer": {
+"source": "search",
+"year": 2008
+},
+"0050_clubcanthandleme": {
+"source": "search",
+"year": 2010
+},
+"0052_collector": {
+"source": "both",
+"year": 2005
+},
+"0053_commander": {
+"source": "search",
+"year": 2010
+},
+"0054_conceited": {
+"source": "search",
+"year": 2005
+},
+"0055_constantmotion": {
+"source": "both",
+"year": 2007
+},
+"0056_control": {
+"source": "search",
+"year": 1986
+},
+"0057_crankthat": {
+"source": null,
+"year": null
+},
+"0058_criticalacclaim": {
+"source": "both",
+"year": 2007
+},
+"0059_cupidshuffle": {
+"source": "search",
+"year": 2007
+},
+"0061_dabutt": {
+"source": null,
+"year": null
+},
+"0062_dance": {
+"source": "search",
+"year": 2006
+},
+"0063_daysgoby": {
+"source": "search",
+"year": 2001
+},
+"0065_deadandbloated": {
+"source": "both",
+"year": 1992
+},
+"0066_decentdaysandnights": {
+"source": "both",
+"year": 2004
+},
+"0067_deep": {
+"source": "both",
+"year": 1991
+},
+"0068_devilsisland": {
+"source": "search",
+"year": 1984
+},
+"0069_digginmedown": {
+"source": "both",
+"year": 2010
+},
+"0070_dipitlow": {
+"source": "search",
+"year": 2004
+},
+"0071_dirtypool": {
+"source": "search",
+"year": 1979
+},
+"0072_discoinferno": {
+"source": "search",
+"year": 1976
+},
+"0073_disturbia": {
+"source": "search",
+"year": 2008
+},
+"0074_djgotusfallininlove": {
+"source": null,
+"year": null
+},
+"0075_dontcha": {
+"source": "search",
+"year": 2005
+},
+"0077_dontsweat": {
+"source": "search",
+"year": 1992
+},
+"0078_donttouchme": {
+"source": "search",
+"year": 2008
+},
+"0079_dontyouwantme": {
+"source": "search",
+"year": 1981
+},
+"0080_down": {
+"source": "search",
+"year": 2009
+},
+"0081_downonme": {
+"source": "search",
+"year": 2011
+},
+"0082_dragosteadintei": {
+"source": "search",
+"year": 2004
+},
+"0083_dragthewaters": {
+"source": "search",
+"year": 1996
+},
+"0084_dropitlikeitshot": {
+"source": "search",
+"year": 2004
+},
+"0085_electricboogie": {
+"source": "search",
+"year": 1983
+},
+"0086_escapade": {
+"source": "search",
+"year": 1989
+},
+"0087_evacuate": {
+"source": "search",
+"year": 2011
+},
+"0088_everybody": {
+"source": "search",
+"year": 1997
+},
+"0090_fearofthedarklive": {
+"source": "search",
+"year": 1984
+},
+"0091_fellonblackdays": {
+"source": "both",
+"year": 1994
+},
+"0092_fergalicious": {
+"source": "search",
+"year": 2006
+},
+"0093_fireburning": {
+"source": "search",
+"year": 2009
+},
+"0094_fireflies": {
+"source": "both",
+"year": 2009
+},
+"0095_firework": {
+"source": "search",
+"year": 2010
+},
+"0096_fivemagics": {
+"source": "both",
+"year": 1990
+},
+"0098_floods": {
+"source": "search",
+"year": 1996
+},
+"0099_forgetyou": {
+"source": "search",
+"year": 2010
+},
+"0100_futureperfecttense": {
+"source": "both",
+"year": 2009
+},
+"0101_galang": {
+"source": "search",
+"year": 2005
+},
+"0102_gangstaluv": {
+"source": "both",
+"year": 2009
+},
+"0104_getbusy": {
+"source": "search",
+"year": 2002
+},
+"0105_getdownonit": {
+"source": "search",
+"year": 1981
+},
+"0106_getitshawty": {
+"source": "search",
+"year": 2007
+},
+"0107_getlow": {
+"source": "search",
+"year": 2002
+},
+"0108_getup": {
+"source": "both",
+"year": 1970
+},
+"0109_geturfreakon": {
+"source": "both",
+"year": 2001
+},
+"0110_girlsandboys": {
+"source": "search",
+"year": 1994
+},
+"0111_girlsonfilm": {
+"source": "both",
+"year": 1981
+},
+"0112_giveitup": {
+"source": "search",
+"year": 2009
+},
+"0113_giveituptome": {
+"source": "search",
+"year": 2006
+},
+"0114_givemeeverything": {
+"source": "search",
+"year": 2011
+},
+"0115_gonnamakeyousweat": {
+"source": "search",
+"year": 1990
+},
+"0116_goodies": {
+"source": "search",
+"year": 2004
+},
+"0117_goodmorningblackfriday": {
+"source": "search",
+"year": 1986
+},
+"0118_grenade": {
+"source": "search",
+"year": 2010
+},
+"0119_gunpowderandlead": {
+"source": "both",
+"year": 2007
+},
+"0120_hallowedbethyname": {
+"source": "search",
+"year": 1982
+},
+"0122_heardemall": {
+"source": "search",
+"year": 2009
+},
+"0123_heavyduty": {
+"source": "search",
+"year": 1984
+},
+"0124_hello": {
+"source": "search",
+"year": 2010
+},
+"0125_hellogoodmorning": {
+"source": "search",
+"year": 2010
+},
+"0126_heymami": {
+"source": "search",
+"year": 2003
+},
+"0127_hollabackgirl": {
+"source": "search",
+"year": 2004
+},
+"0128_homecoming": {
+"source": "both",
+"year": 2004
+},
+"0129_hotinherre": {
+"source": "search",
+"year": 2002
+},
+"0130_hotstuff": {
+"source": "search",
+"year": 1979
+},
+"0131_iamthebest": {
+"source": null,
+"year": null
+},
+"0132_iceicebaby": {
+"source": "search",
+"year": 1990
+},
+"0133_ifeellove": {
+"source": "search",
+"year": 1977
+},
+"0135_igottafeeling": {
+"source": "search",
+"year": 2008
+},
+"0136_igotyoudancing": {
+"source": "search",
+"year": 2009
+},
+"0137_iknowyouwantme": {
+"source": "search",
+"year": 2009
+},
+"0138_ilikeit": {
+"source": "search",
+"year": 2010
+},
+"0139_imcomingout": {
+"source": "search",
+"year": 1980
+},
+"0140_impacto": {
+"source": "search",
+"year": 2007
+},
+"0141_indaclub": {
+"source": "search",
+"year": 2002
+},
+"0142_indestructible": {
+"source": "both",
+"year": 2008
+},
+"0143_informer": {
+"source": "search",
+"year": 1992
+},
+"0145_iwantyouback": {
+"source": "search",
+"year": 1969
+},
+"0148_jesusofsuburbia": {
+"source": "both",
+"year": 2004
+},
+"0149_johnnyguitar": {
+"source": "both",
+"year": 2009
+},
+"0150_justdance": {
+"source": "search",
+"year": 2008
+},
+"0151_kingofdancehall": {
+"source": "search",
+"year": 2004
+},
+"0152_kingofrock": {
+"source": "search",
+"year": 1985
+},
+"0153_lalaland": {
+"source": "search",
+"year": 2008
+},
+"0155_lapdance": {
+"source": "search",
+"year": 2001
+},
+"0156_lastnight": {
+"source": "search",
+"year": 2007
+},
+"0157_leanwitit": {
+"source": "search",
+"year": 2006
+},
+"0158_letitrock": {
+"source": "search",
+"year": 2012
+},
+"0159_letthemusicplay": {
+"source": "search",
+"year": 1983
+},
+"0160_likeag6": {
+"source": "search",
+"year": 2011
+},
+"0161_limelight": {
+"source": "search",
+"year": 1981
+},
+"0162_lobotomy": {
+"source": "both",
+"year": 2009
+},
+"0164_low": {
+"source": "search",
+"year": 2008
+},
+"0165_lucretia": {
+"source": "both",
+"year": 1990
+},
+"0166_macarena": {
+"source": "search",
+"year": 1993
+},
+"0167_makesomenoise": {
+"source": "both",
+"year": 2011
+},
+"0168_maneater": {
+"source": "search",
+"year": 2006
+},
+"0169_manicdepression": {
+"source": "both",
+"year": 1967
+},
+"0170_manyshadesofblack": {
+"source": "both",
+"year": 2008
+},
+"0171_marchofthepigs": {
+"source": "both",
+"year": 1994
+},
+"0172_marrythenight": {
+"source": "search",
+"year": 2011
+},
+"0173_massiveattack": {
+"source": "search",
+"year": 2010
+},
+"0174_maythisbelove": {
+"source": "search",
+"year": 1967
+},
+"0175_meddle": {
+"source": "search",
+"year": 2008
+},
+"0176_megasus": {
+"source": "search",
+"year": 2009
+},
+"0177_milkshake": {
+"source": "search",
+"year": 2003
+},
+"0178_mountainman": {
+"source": "both",
+"year": 2009
+},
+"0179_moveslikejagger": {
+"source": "search",
+"year": 2011
+},
+"0181_mrsaxobeat": {
+"source": "search",
+"year": 2011
+},
+"0182_mycurse": {
+"source": "both",
+"year": 2006
+},
+"0183_mynameisjonas": {
+"source": "id",
+"year": 1994
+},
+"0184_myprerogative": {
+"source": "search",
+"year": 1988
+},
+"0185_nasty": {
+"source": "search",
+"year": 1986
+},
+"0186_nearlylostyou": {
+"source": "both",
+"year": 1992
+},
+"0189_neversaynever": {
+"source": "search",
+"year": 2011
+},
+"0190_newfang": {
+"source": "both",
+"year": 2009
+},
+"0191_newslang": {
+"source": "search",
+"year": 2000
+},
+"0194_nomoretears": {
+"source": "search",
+"year": 1991
+},
+"0195_nookie": {
+"source": "search",
+"year": 1997
+},
+"0197_nothinonyou": {
+"source": "search",
+"year": 2010
+},
+"0198_nowthatwefoundlove": {
+"source": "search",
+"year": 1991
+},
+"0199_numberofthebeast2": {
+"source": "both",
+"year": 1982
+},
+"0200_oceansize": {
+"source": "both",
+"year": 1988
+},
+"0201_oh": {
+"source": "search",
+"year": 2010
+},
+"0204_onlyamemory": {
+"source": "search",
+"year": 2005
+},
+"0207_oopsohmy": {
+"source": "search",
+"year": 2001
+},
+"0208_opp": {
+"source": "search",
+"year": 1991
+},
+"0209_paparazzi": {
+"source": "both",
+"year": 2008
+},
+"0212_peoplegotalotofnerve": {
+"source": "both",
+"year": 2009
+},
+"0214_planetrock": {
+"source": "search",
+"year": 1982
+},
+"0215_pointofknowreturn": {
+"source": "search",
+"year": 1977
+},
+"0216_poison": {
+"source": "search",
+"year": 1989
+},
+"0217_pokerface": {
+"source": "search",
+"year": 2008
+},
+"0218_policyoftruth": {
+"source": "search",
+"year": 1985
+},
+"0219_pondereplay": {
+"source": "search",
+"year": 2005
+},
+"0220_promiscuous": {
+"source": "search",
+"year": 2006
+},
+"0222_realgoodlooking": {
+"source": "both",
+"year": 2004
+},
+"0223_reallove": {
+"source": "search",
+"year": 1992
+},
+"0226_rendezvu": {
+"source": "search",
+"year": 1998
+},
+"0227_replay": {
+"source": "search",
+"year": 2009
+},
+"0229_ridingonthewind": {
+"source": "search",
+"year": 1982
+},
+"0231_rightthurr": {
+"source": "search",
+"year": 2003
+},
+"0233_rocknrollnightmare": {
+"source": "search",
+"year": 2009
+},
+"0234_roundandround": {
+"source": "search",
+"year": 2010
+},
+"0235_rudeboy": {
+"source": "search",
+"year": 2009
+},
+"0236_rumpshaker": {
+"source": "search",
+"year": 1992
+},
+"0237_run": {
+"source": "both",
+"year": 2008
+},
+"0238_sambadejaneiro": {
+"source": "search",
+"year": 1996
+},
+"0239_sandm": {
+"source": "search",
+"year": 2010
+},
+"0240_sandstorm": {
+"source": "search",
+"year": 1999
+},
+"0241_satellite": {
+"source": "id",
+"year": 2010
+},
+"0242_satisfaction": {
+"source": "search",
+"year": 2003
+},
+"0243_saucyjack": {
+"source": "search",
+"year": 2009
+},
+"0244_sayaah": {
+"source": "search",
+"year": 2010
+},
+"0245_sayhey": {
+"source": "search",
+"year": 2008
+},
+"0246_scenario": {
+"source": "both",
+"year": 1991
+},
+"0247_scream": {
+"source": "both",
+"year": 2012
+},
+"0248_screamingfor": {
+"source": "both",
+"year": 1982
+},
+"0249_sensualseduction": {
+"source": "search",
+"year": 2007
+},
+"0250_sexyandiknowit": {
+"source": "search",
+"year": 2011
+},
+"0251_sexychick": {
+"source": "search",
+"year": 2009
+},
+"0254_sixsixsix": {
+"source": "search",
+"year": 1982
+},
+"0255_sleepwalker": {
+"source": "search",
+"year": 2007
+},
+"0257_somebodytolove": {
+"source": "search",
+"year": 2010
+},
+"0258_sorry": {
+"source": "both",
+"year": 2008
+},
+"0259_spiceupyourlife": {
+"source": "search",
+"year": 1997
+},
+"0261_starships": {
+"source": "search",
+"year": 2012
+},
+"0262_stash": {
+"source": "search",
+"year": 1990
+},
+"0264_stereolove": {
+"source": "search",
+"year": 2009
+},
+"0265_straightlines": {
+"source": "search",
+"year": 2006
+},
+"0266_straightup": {
+"source": "search",
+"year": 2005
+},
+"0267_superfreak": {
+"source": "search",
+"year": 1981
+},
+"0268_supersonic": {
+"source": "search",
+"year": 1987
+},
+"0269_sweettalk": {
+"source": "search",
+"year": 2002
+},
+"0270_takeovercontrol": {
+"source": "search",
+"year": 2011
+},
+"0271_teachmehowtodougie": {
+"source": "search",
+"year": 2010
+},
+"0272_teachmehowtojerk": {
+"source": "search",
+"year": 2009
+},
+"0273_technologic": {
+"source": "search",
+"year": 2005
+},
+"0274_temperature": {
+"source": "both",
+"year": 2005
+},
+"0276_texasflood": {
+"source": "both",
+"year": 1983
+},
+"0277_thashiznit": {
+"source": "search",
+"year": 2005
+},
+"0278_thatsthahomie": {
+"source": "both",
+"year": 2009
+},
+"0279_thebreaks": {
+"source": "search",
+"year": 1980
+},
+"0280_thedayitriedtolive": {
+"source": "search",
+"year": 1993
+},
+"0281_theedgeofglory": {
+"source": "search",
+"year": 1980
+},
+"0282_thegreatsatan": {
+"source": "search",
+"year": 2005
+},
+"0283_thehumptydance": {
+"source": "search",
+"year": 1989
+},
+"0284_thehustle": {
+"source": "search",
+"year": 1984
+},
+"0285_thekill": {
+"source": "search",
+"year": 2005
+},
+"0286_theragelive": {
+"source": "id",
+"year": 2010
+},
+"0287_therewasatime": {
+"source": "search",
+"year": 2006
+},
+"0288_thewayiare": {
+"source": "search",
+"year": 2007
+},
+"0289_thisisexile": {
+"source": "search",
+"year": 2008
+},
+"0290_thisishowwedoit": {
+"source": "search",
+"year": 1995
+},
+"0291_thrasher": {
+"source": "search",
+"year": 2006
+},
+"0292_timeslikethese": {
+"source": "both",
+"year": 2002
+},
+"0293_tomsawyer2": {
+"source": "search",
+"year": 1981
+},
+"0294_tonighttonight": {
+"source": "both",
+"year": 2011
+},
+"0295_toxic": {
+"source": "search",
+"year": 2003
+},
+"0296_transmaniaconmc": {
+"source": "both",
+"year": 1972
+},
+"0297_troublecomesrunning": {
+"source": "both",
+"year": 2010
+},
+"0298_turnmeon": {
+"source": "search",
+"year": 2001
+},
+"0299_turnthebeataround": {
+"source": "search",
+"year": 1976
+},
+"0301_unclejohnsband": {
+"source": "both",
+"year": 1970
+},
+"0302_venus": {
+"source": "search",
+"year": 1986
+},
+"0303_wakeupdead": {
+"source": "search",
+"year": 1986
+},
+"0304_weaponofchoice": {
+"source": "search",
+"year": 2001
+},
+"0305_wenospeakamericano": {
+"source": "search",
+"year": 2009
+},
+"0306_werunthis": {
+"source": "search",
+"year": 2005
+},
+"0307_whatdoesntkillyou": {
+"source": "both",
+"year": 2011
+},
+"0308_whatislove": {
+"source": "search",
+"year": 1992
+},
+"0309_whatsmyname": {
+"source": "search",
+"year": 2009
+},
+"0310_whineup": {
+"source": "search",
+"year": 2007
+},
+"0311_whipmyhair": {
+"source": "search",
+"year": 2010
+},
+"0312_whitefalconfuzz": {
+"source": "both",
+"year": 2009
+},
+"0314_whoomp": {
+"source": "search",
+"year": 1993
+},
+"0315_whygo": {
+"source": "search",
+"year": 1991
+},
+"0316_wildones": {
+"source": "search",
+"year": 2011
+},
+"0318_windup": {
+"source": null,
+"year": null
+},
+"0319_withoutyou": {
+"source": "search",
+"year": 1989
+},
+"0320_wolflikeme": {
+"source": "search",
+"year": 2001
+},
+"0321_wonderwall": {
+"source": "search",
+"year": 1995
+},
+"0322_wordup": {
+"source": "search",
+"year": 1986
+},
+"0323_yeah": {
+"source": null,
+"year": null
+},
+"0324_yeah3x": {
+"source": "search",
+"year": 2010
+},
+"0325_ymca": {
+"source": "search",
+"year": 1978
+},
+"0326_yougotittherightstuff": {
+"source": "search",
+"year": 1988
+},
+"0327_youmakemefeel": {
+"source": "both",
+"year": 2011
+},
+"0328_youmakemefeeldc": {
+"source": "search",
+"year": 2011
+},
+"0329_youreajerk": {
+"source": "search",
+"year": 2009
+},
+"0330_50waystosaygoodbye": {
+"source": "both",
+"year": 2012
+},
+"0332_alejandro": {
+"source": "both",
+"year": 2009
+},
+"0333_allday": {
+"source": "both",
+"year": 2010
+},
+"0334_alltherightplaces": {
+"source": "both",
+"year": 2011
+},
+"0335_allyourlife": {
+"source": "both",
+"year": 2010
+},
+"0336_alonewithyou": {
+"source": "both",
+"year": 2011
+},
+"0337_alwayssomethingthere": {
+"source": "both",
+"year": 1982
+},
+"0338_animal": {
+"source": "both",
+"year": 2010
+},
+"0339_aslongasyouloveme": {
+"source": "both",
+"year": 2012
+},
+"0340_backintime": {
+"source": "both",
+"year": 2012
+},
+"0341_baggageclaim": {
+"source": "both",
+"year": 2011
+},
+"0342_bangpop": {
+"source": "both",
+"year": 2010
+},
+"0344_beautifullife": {
+"source": "both",
+"year": 1995
+},
+"0345_beinlovetonight": {
+"source": "both",
+"year": 2012
+},
+"0346_birthdaydress": {
+"source": "both",
+"year": 2011
+},
+"0347_bitch": {
+"source": "both",
+"year": 1997
+},
+"0348_blackout": {
+"source": "both",
+"year": 2011
+},
+"0349_blow": {
+"source": "both",
+"year": 2010
+},
+"0350_blowme": {
+"source": "both",
+"year": 2012
+},
+"0351_blowup": {
+"source": "search",
+"year": 2011
+},
+"0352_boogiewonderland": {
+"source": "both",
+"year": 1979
+},
+"0353_bottomsup": {
+"source": "search",
+"year": 2010
+},
+"0354_brandnewday": {
+"source": null,
+"year": null
+},
+"0355_brokenhearted": {
+"source": "both",
+"year": 2012
+},
+"0356_californiagurls": {
+"source": "both",
+"year": 2010
+},
+"0357_cheers": {
+"source": "search",
+"year": 2009
+},
+"0358_children": {
+"source": "both",
+"year": 2011
+},
+"0359_cominghome": {
+"source": "both",
+"year": 2010
+},
+"0360_coolerthanme": {
+"source": "both",
+"year": 2009
+},
+"0361_countrymustbecountrywide": {
+"source": "both",
+"year": 2010
+},
+"0362_crazygirl": {
+"source": "both",
+"year": 2011
+},
+"0363_darkside": {
+"source": "both",
+"year": 2011
+},
+"0364_deuces": {
+"source": "both",
+"year": 2010
+},
+"0365_dirtroadanthem": {
+"source": "both",
+"year": 2010
+},
+"0366_domino": {
+"source": "both",
+"year": 2011
+},
+"0367_dontdreamitsover": {
+"source": "both",
+"year": 1986
+},
+"0368_dontwakemeup": {
+"source": "both",
+"year": 2012
+},
+"0369_dontyouworrychild": {
+"source": "both",
+"year": 2012
+},
+"0370_downonme": {
+"source": "both",
+"year": 2010
+},
+"0371_downunder": {
+"source": "search",
+"year": 1980
+},
+"0372_drinkinmyhand": {
+"source": "both",
+"year": 2011
+},
+"0373_driveby": {
+"source": "both",
+"year": 2012
+},
+"0374_drunkonyou": {
+"source": "both",
+"year": 2011
+},
+"0375_dynamite": {
+"source": "both",
+"year": 2010
+},
+"0376_earthquake": {
+"source": "both",
+"year": 2011
+},
+"0377_eatdirt": {
+"source": "both",
+"year": 2012
+},
+"0378_effinperfect": {
+"source": "both",
+"year": 2010
+},
+"0379_et": {
+"source": "both",
+"year": 2011
+},
+"0380_everybodytalks": {
+"source": "both",
+"year": 2011
+},
+"0381_everythingyouwant": {
+"source": "both",
+"year": 1999
+},
+"0382_fatherofmine": {
+"source": "search",
+"year": 1994
+},
+"0383_feelsoclose": {
+"source": "id",
+"year": 2011
+},
+"0384_finally": {
+"source": "search",
+"year": 1992
+},
+"0385_fiveoclock": {
+"source": "id",
+"year": 2012
+},
+"0386_footloose": {
+"source": "id",
+"year": 1984
+},
+"0387_free": {
+"source": "search",
+"year": 2010
+},
+"0388_gangnamstyle": {
+"source": "both",
+"year": 2012
+},
+"0389_gettinoveryou": {
+"source": "both",
+"year": 2009
+},
+"0390_getyourselfbackhome": {
+"source": "both",
+"year": 2011
+},
+"0391_givemeallyourluvin": {
+"source": "both",
+"year": 2012
+},
+"0392_givemeyourhand": {
+"source": "both",
+"year": 2012
+},
+"0393_giveyourheartabreak": {
+"source": "both",
+"year": 2011
+},
+"0394_godgavemetoyou": {
+"source": "both",
+"year": 2011
+},
+"0395_gold": {
+"source": "both",
+"year": 2012
+},
+"0396_goodfeeling": {
+"source": "both",
+"year": 2011
+},
+"0397_goodlife": {
+"source": "both",
+"year": 2009
+},
+"0398_goodtime": {
+"source": "both",
+"year": 2012
+},
+"0399_gotmygirls": {
+"source": "both",
+"year": 2010
+},
+"0400_heatofthemoment": {
+"source": "both",
+"year": 1982
+},
+"0401_hello": {
+"source": "both",
+"year": 2012
+},
+"0402_herestous": {
+"source": "both",
+"year": 2012
+},
+"0403_heybaby": {
+"source": "both",
+"year": 2008
+},
+"0404_holditagainstme": {
+"source": "both",
+"year": 2011
+},
+"0405_home": {
+"source": "both",
+"year": 2012
+},
+"0406_honeybee": {
+"source": "both",
+"year": 2011
+},
+"0407_humpinaround": {
+"source": "both",
+"year": 1992
+},
+"0408_icanonlyimagine": {
+"source": "both",
+"year": 2011
+},
+"0409_idontlikeyou": {
+"source": "both",
+"year": 2012
+},
+"0411_ifihadyou": {
+"source": "both",
+"year": 2009
+},
+"0412_ifitmakesyouhappy": {
+"source": "both",
+"year": 1996
+},
+"0413_ifyoucouldonlysee": {
+"source": "both",
+"year": 1996
+},
+"0414_illbe": {
+"source": "both",
+"year": 1997
+},
+"0415_illbewaiting": {
+"source": "search",
+"year": 2010
+},
+"0416_impossible": {
+"source": "id",
+"year": 2010
+},
+"0418_inthedark": {
+"source": "both",
+"year": 2011
+},
+"0419_itgirl": {
+"source": "both",
+"year": 2011
+},
+"0420_itsrainingmen": {
+"source": "id",
+"year": 1982
+},
+"0421_ittakestwo": {
+"source": "search",
+"year": 1988
+},
+"0422_itwillrain": {
+"source": "both",
+"year": 2011
+},
+"0423_iwannago": {
+"source": "both",
+"year": 2011
+},
+"0424_justadream": {
+"source": "both",
+"year": 2010
+},
+"0425_justakiss": {
+"source": "both",
+"year": 2011
+},
+"0426_justcantgetenough": {
+"source": "both",
+"year": 2010
+},
+"0428_kingofanything": {
+"source": "both",
+"year": 2010
+},
+"0430_lastfridaynight": {
+"source": "both",
+"year": 2010
+},
+"0431_letitrain": {
+"source": "both",
+"year": 2011
+},
+"0432_letsgo": {
+"source": "both",
+"year": 2012
+},
+"0433_lighters": {
+"source": "both",
+"year": 2011
+},
+"0434_lights": {
+"source": "both",
+"year": 2010
+},
+"0435_lookatmenow": {
+"source": "both",
+"year": 2008
+},
+"0436_loveactually": {
+"source": "both",
+"year": 2012
+},
+"0437_lovelikewoe": {
+"source": "both",
+"year": 2010
+},
+"0438_loverlover": {
+"source": "both",
+"year": 2010
+},
+"0439_lovethewayyoulie": {
+"source": "both",
+"year": 2010
+},
+"0440_loveyoulikealovesong": {
+"source": "both",
+"year": 2011
+},
+"0441_lovingyoutonight": {
+"source": "both",
+"year": 2010
+},
+"0442_lullaby": {
+"source": "search",
+"year": 1998
+},
+"0443_magic": {
+"source": "both",
+"year": 2010
+},
+"0444_maybe": {
+"source": "both",
+"year": 2009
+},
+"0446_midnightcity": {
+"source": "both",
+"year": 2011
+},
+"0447_mindyourmanners": {
+"source": "id",
+"year": 2011
+},
+"0448_mine": {
+"source": "both",
+"year": 2010
+},
+"0449_misery": {
+"source": "both",
+"year": 2010
+},
+"0450_more": {
+"source": "both",
+"year": 2010
+},
+"0451_mrknowitall": {
+"source": "both",
+"year": 2011
+},
+"0452_myfirstkiss": {
+"source": "both",
+"year": 2010
+},
+"0453_mygirl": {
+"source": "search",
+"year": 2010
+},
+"0454_myohmy": {
+"source": "both",
+"year": 2012
+},
+"0455_nevertearusapart": {
+"source": "both",
+"year": 1987
+},
+"0456_nohands": {
+"source": "both",
+"year": 2010
+},
+"0457_nothing": {
+"source": "both",
+"year": 2010
+},
+"0458_notorious": {
+"source": "both",
+"year": 1986
+},
+"0459_notoveryou": {
+"source": "both",
+"year": 2011
+},
+"0461_obsession": {
+"source": "both",
+"year": 2010
+},
+"0462_oldalabama": {
+"source": "id",
+"year": 2012
+},
+"0463_onemorenight": {
+"source": "both",
+"year": 2012
+},
+"0465_onething": {
+"source": "both",
+"year": 2011
+},
+"0466_onthedarkside": {
+"source": "both",
+"year": 1983
+},
+"0467_onthefloor": {
+"source": "both",
+"year": 2011
+},
+"0468_openarms": {
+"source": "both",
+"year": 1981
+},
+"0469_ordinaryworld": {
+"source": "both",
+"year": 1993
+},
+"0470_ours": {
+"source": "search",
+"year": 2010
+},
+"0471_paradise": {
+"source": "both",
+"year": 2011
+},
+"0472_partofme": {
+"source": "both",
+"year": 2012
+},
+"0473_payphone": {
+"source": "both",
+"year": 2012
+},
+"0474_pleasedontgo": {
+"source": "search",
+"year": 2002
+},
+"0475_poisonedwithlove": {
+"source": "both",
+"year": 2011
+},
+"0476_pontoon": {
+"source": "both",
+"year": 2012
+},
+"0478_prayforyou": {
+"source": "both",
+"year": 2010
+},
+"0479_pricetag": {
+"source": "id",
+"year": 2011
+},
+"0480_raiseyourglass": {
+"source": "both",
+"year": 2010
+},
+"0481_reallove": {
+"source": "both",
+"year": 1989
+},
+"0482_redsolocup": {
+"source": "both",
+"year": 2011
+},
+"0483_ridinsolo": {
+"source": "both",
+"year": 2010
+},
+"0484_rockthatbody": {
+"source": "search",
+"year": 2009
+},
+"0485_rollinginthedeep": {
+"source": "both",
+"year": 2010
+},
+"0486_rundatback": {
+"source": "both",
+"year": 2012
+},
+"0487_secrets": {
+"source": "both",
+"year": 2009
+},
+"0488_september": {
+"source": "both",
+"year": 2009
+},
+"0489_shakeyourbody": {
+"source": "id",
+"year": 1978
+},
+"0490_showme": {
+"source": "both",
+"year": 2011
+},
+"0491_skyscraper": {
+"source": "both",
+"year": 2011
+},
+"0492_sm": {
+"source": "id",
+"year": 2010
+},
+"0494_somebodythatiusedtoknow": {
+"source": "both",
+"year": 2011
+},
+"0495_someonelikeyou": {
+"source": "search",
+"year": 2010
+},
+"0496_sparksfly": {
+"source": "both",
+"year": 2010
+},
+"0497_speakers": {
+"source": "search",
+"year": 2009
+},
+"0498_springsteen": {
+"source": "both",
+"year": 2011
+},
+"0499_starbuckssmile": {
+"source": "both",
+"year": 2011
+},
+"0500_stay": {
+"source": "id",
+"year": 1994
+},
+"0501_stayawhile": {
+"source": "both",
+"year": 2012
+},
+"0502_stronger": {
+"source": "both",
+"year": 2010
+},
+"0503_stucklikeglue": {
+"source": "both",
+"year": 2010
+},
+"0504_suspiciousminds": {
+"source": "search",
+"year": 1972
+},
+"0505_takeitoff": {
+"source": "both",
+"year": 2010
+},
+"0506_takemehometonight": {
+"source": "both",
+"year": 1986
+},
+"0507_teenagedream": {
+"source": "both",
+"year": 2010
+},
+"0508_tennesseeme": {
+"source": "both",
+"year": 2010
+},
+"0509_thelazysong": {
+"source": "both",
+"year": 2010
+},
+"0510_theonethatgotaway": {
+"source": "both",
+"year": 2010
+},
+"0511_theonlyexception": {
+"source": "both",
+"year": 2009
+},
+"0512_theshowgoeson": {
+"source": "both",
+"year": 2010
+},
+"0513_thetime": {
+"source": "both",
+"year": 2010
+},
+"0514_thetimeofmylife": {
+"source": "both",
+"year": 1987
+},
+"0515_thisafternoon": {
+"source": "search",
+"year": 2008
+},
+"0516_thisorthat": {
+"source": "both",
+"year": 2011
+},
+"0517_tilltheworldends": {
+"source": "both",
+"year": 2011
+},
+"0519_titanium": {
+"source": "search",
+"year": 2011
+},
+"0520_tonight": {
+"source": "both",
+"year": 2010
+},
+"0521_tooclose": {
+"source": "both",
+"year": 2011
+},
+"0522_turnupthemusic": {
+"source": "both",
+"year": 2012
+},
+"0523_ucanttouchthis": {
+"source": "both",
+"year": 1990
+},
+"0524_undoit": {
+"source": "both",
+"year": 2009
+},
+"0525_venus": {
+"source": "both",
+"year": 1986
+},
+"0526_waitingoutsidethelines": {
+"source": "both",
+"year": 2010
+},
+"0527_wantuback": {
+"source": "id",
+"year": 2011
+},
+"0528_werunthenight": {
+"source": "both",
+"year": 2011
+},
+"0529_werwhower": {
+"source": "both",
+"year": 2010
+},
+"0530_whatthehell": {
+"source": "both",
+"year": 2011
+},
+"0531_whenwestandtogether": {
+"source": "both",
+"year": 2011
+},
+"0532_whistle": {
+"source": "both",
+"year": 2012
+},
+"0533_whosays": {
+"source": "both",
+"year": 2011
+},
+"0534_wideawake": {
+"source": "both",
+"year": 2012
+},
+"0535_withoutyou": {
+"source": "both",
+"year": 2011
+},
+"0536_workout": {
+"source": "search",
+"year": 2001
+},
+"0537_writteninthestars": {
+"source": "both",
+"year": 2010
+},
+"0538_you": {
+"source": "search",
+"year": 2010
+},
+"0539_youandi": {
+"source": "search",
+"year": 2010
+},
+"0540_youandme": {
+"source": "both",
+"year": 2011
+},
+"0541_youdroppedabombonme": {
+"source": "search",
+"year": 1982
+},
+"0542_yougetwhatyougive": {
+"source": "both",
+"year": 1998
+},
+"0543_yougonnafly": {
+"source": "both",
+"year": 2010
+},
+"0544_yougottabe": {
+"source": "both",
+"year": 1994
+},
+"0545_youkeepmehangingon": {
+"source": "both",
+"year": 1986
+},
+"0546_18days": {
+"source": "search",
+"year": 2006
+},
+"0547_1901boflexdpassionpitremix": {
+"source": "both",
+"year": 2009
+},
+"0548_2getherextended": {
+"source": "both",
+"year": 2011
+},
+"0549_515": {
+"source": "both",
+"year": 2012
+},
+"0550_aboutyounow": {
+"source": "both",
+"year": 2008
+},
+"0551_accordingtoyou": {
+"source": "both",
+"year": 2009
+},
+"0552_addicted": {
+"source": "both",
+"year": 2008
+},
+"0553_alivefeatthegoodnatured": {
+"source": "search",
+"year": 2011
+},
+"0554_allalright": {
+"source": "both",
+"year": 2012
+},
+"0555_allaroundme": {
+"source": "both",
+"year": 2005
+},
+"0556_allaroundtheworld": {
+"source": "both",
+"year": 2012
+},
+"0557_alligator": {
+"source": "both",
+"year": 2009
+},
+"0558_allnightlong": {
+"source": "id",
+"year": 2011
+},
+"0559_alltherightmoves": {
+"source": "both",
+"year": 2009
+},
+"0560_almostlovenow": {
+"source": "both",
+"year": 2010
+},
+"0561_alorsondanse": {
+"source": "both",
+"year": 2011
+},
+"0562_alreadygone": {
+"source": "both",
+"year": 2009
+},
+"0564_americanboybenny": {
+"source": "both",
+"year": 2009
+},
+"0565_americanhoney": {
+"source": "search",
+"year": 2009
+},
+"0566_americanwoman": {
+"source": "search",
+"year": 1998
+},
+"0567_anythingcouldhappen": {
+"source": "both",
+"year": 2012
+},
+"0568_apologize": {
+"source": "both",
+"year": 2007
+},
+"0569_arrow": {
+"source": "both",
+"year": 2009
+},
+"0570_aslongasyouloveme": {
+"source": "both",
+"year": 2012
+},
+"0571_atlantis": {
+"source": "both",
+"year": 2012
+},
+"0572_awake": {
+"source": "both",
+"year": 2012
+},
+"0573_babyludacris": {
+"source": "both",
+"year": 2010
+},
+"0574_badromanceappboyz": {
+"source": null,
+"year": null
+},
+"0575_badromanceskrillexremix": {
+"source": "both",
+"year": 2009
+},
+"0576_barbrastreisand": {
+"source": "search",
+"year": 2009
+},
+"0577_battlefieldmainversion": {
+"source": "both",
+"year": 2009
+},
+"0578_bealright": {
+"source": "both",
+"year": 2012
+},
+"0579_beatitstudioversion": {
+"source": "both",
+"year": 2008
+},
+"0580_beautiful": {
+"source": "both",
+"year": 2002
+},
+"0581_beautifulcarlyrae": {
+"source": "id",
+"year": 2012
+},
+"0582_beautifulday": {
+"source": "both",
+"year": 2000
+},
+"0583_beautifulgirls": {
+"source": "both",
+"year": 2007
+},
+"0585_beautyandabeat": {
+"source": "both",
+"year": 2012
+},
+"0586_bed": {
+"source": "both",
+"year": 2007
+},
+"0587_bedrock": {
+"source": "id",
+"year": 2009
+},
+"0588_believe": {
+"source": "both",
+"year": 2012
+},
+"0589_bestieverhad": {
+"source": "both",
+"year": 2009
+},
+"0590_betterintime": {
+"source": "both",
+"year": 2005
+},
+"0591_biggirlsdontcry": {
+"source": "id",
+"year": 2007
+},
+"0592_blameit": {
+"source": "both",
+"year": 2009
+},
+"0593_blameitradioedit": {
+"source": "both",
+"year": 2009
+},
+"0594_bleedinglove": {
+"source": "both",
+"year": 2007
+},
+"0595_blonde": {
+"source": "both",
+"year": 2012
+},
+"0596_bonbon": {
+"source": "search",
+"year": 2010
+},
+"0597_boomboomguetta": {
+"source": "both",
+"year": 2009
+},
+"0598_boomboompow": {
+"source": "id",
+"year": 2009
+},
+"0599_boyfriend": {
+"source": "both",
+"year": 2012
+},
+"0600_breakeven": {
+"source": "both",
+"year": 2008
+},
+"0602_breaktheice": {
+"source": "both",
+"year": 2005
+},
+"0603_breaktheicejasonnevinsmix": {
+"source": "both",
+"year": 2009
+},
+"0604_bustitbabypart2": {
+"source": "search",
+"year": 2007
+},
+"0607_cantholdus": {
+"source": "both",
+"year": 2011
+},
+"0608_canttellmenothing": {
+"source": "both",
+"year": 2007
+},
+"0609_carryon": {
+"source": "both",
+"year": 2012
+},
+"0610_castle": {
+"source": "both",
+"year": 2012
+},
+"0611_catchingfeelings": {
+"source": "both",
+"year": 2012
+},
+"0613_celebrationbennybenassi": {
+"source": "both",
+"year": 2009
+},
+"0614_cinema": {
+"source": null,
+"year": null
+},
+"0615_circus": {
+"source": "search",
+"year": 2008
+},
+"0616_citygirl": {
+"source": "both",
+"year": 2002
+},
+"0617_citylights": {
+"source": "both",
+"year": 2012
+},
+"0618_clocks": {
+"source": "id",
+"year": 2002
+},
+"0619_closer": {
+"source": "both",
+"year": 2008
+},
+"0620_closertands": {
+"source": "both",
+"year": 2012
+},
+"0621_clubcanthandleme": {
+"source": "both",
+"year": 2010
+},
+"0622_clumsy": {
+"source": "search",
+"year": 2006
+},
+"0623_comeongethigher": {
+"source": "both",
+"year": 2007
+},
+"0625_complicated": {
+"source": "search",
+"year": 2001
+},
+"0626_coolerthanme": {
+"source": "both",
+"year": 2009
+},
+"0627_cowboyboots": {
+"source": "both",
+"year": 2012
+},
+"0628_crankthatsouljaboy": {
+"source": "both",
+"year": 2007
+},
+"0629_crush": {
+"source": "both",
+"year": 2008
+},
+"0630_crushcrushcrush": {
+"source": "both",
+"year": 2007
+},
+"0631_curiosity": {
+"source": "both",
+"year": 2012
+},
+"0632_cyclone": {
+"source": "both",
+"year": 2007
+},
+"0633_dancingmachine": {
+"source": "both",
+"year": 2009
+},
+"0634_dangerous": {
+"source": "both",
+"year": 2008
+},
+"0636_daynnitecrookersremix": {
+"source": "both",
+"year": 2008
+},
+"0637_daynniteremix": {
+"source": "both",
+"year": 2009
+},
+"0638_deadandgone": {
+"source": "both",
+"year": 2009
+},
+"0639_dieinyourarms": {
+"source": "both",
+"year": 2012
+},
+"0640_disturbia2": {
+"source": "both",
+"year": 2008
+},
+"0642_dontconfess": {
+"source": "both",
+"year": 2002
+},
+"0643_dontrush": {
+"source": "both",
+"year": 2009
+},
+"0644_dontsayaword": {
+"source": "both",
+"year": 2012
+},
+"0645_dontstopthemusic": {
+"source": "both",
+"year": 2007
+},
+"0647_dontthinkidontthinkaboutit": {
+"source": "both",
+"year": 2008
+},
+"0648_donttrustme": {
+"source": "both",
+"year": 2008
+},
+"0649_down": {
+"source": "both",
+"year": 2009
+},
+"0650_downlilwayne": {
+"source": "both",
+"year": 2009
+},
+"0651_doyouremember": {
+"source": "both",
+"year": 2009
+},
+"0652_drovemewild": {
+"source": "both",
+"year": 2013
+},
+"0653_dynamite": {
+"source": "id",
+"year": 2011
+},
+"0654_dynamitemixinmarc": {
+"source": "both",
+"year": 2010
+},
+"0655_earthquakey": {
+"source": "search",
+"year": 2011
+},
+"0657_enursbonfire": {
+"source": "both",
+"year": 2009
+},
+"0658_evacuatethedancefloor": {
+"source": "id",
+"year": 2008
+},
+"0659_everybody": {
+"source": "id",
+"year": 2007
+},
+"0660_everymorning": {
+"source": "both",
+"year": 2009
+},
+"0661_everythingaboutyou": {
+"source": "both",
+"year": 2011
+},
+"0662_everytimewetouch": {
+"source": "both",
+"year": 2009
+},
+"0663_explosions": {
+"source": "both",
+"year": 2012
+},
+"0664_eyesextendedmix": {
+"source": "search",
+"year": 2011
+},
+"0665_fall": {
+"source": "both",
+"year": 2012
+},
+"0666_fallin": {
+"source": "both",
+"year": 2001
+},
+"0668_fallinganthem": {
+"source": "both",
+"year": 2009
+},
+"0669_fastforwardffwd": {
+"source": "id",
+"year": 2010
+},
+"0670_fearless": {
+"source": "both",
+"year": 2008
+},
+"0671_feedback": {
+"source": "both",
+"year": 2007
+},
+"0672_feelitinmybones": {
+"source": "both",
+"year": 2010
+},
+"0673_feelsliketonight": {
+"source": "both",
+"year": 2006
+},
+"0674_feelsocloseextendedmix": {
+"source": "search",
+"year": 2011
+},
+"0676_figure8": {
+"source": "both",
+"year": 2012
+},
+"0677_fireburning": {
+"source": "both",
+"year": 2009
+},
+"0678_fireflies": {
+"source": "both",
+"year": 2009
+},
+"0679_firsttime": {
+"source": "both",
+"year": 2007
+},
+"0680_fixaheart": {
+"source": "both",
+"year": 2011
+},
+"0681_flashinglights": {
+"source": "both",
+"year": 2007
+},
+"0682_forever": {
+"source": "both",
+"year": 2008
+},
+"0683_foreverextendedmix": {
+"source": "search",
+"year": 2011
+},
+"0685_forgottolaugh": {
+"source": "both",
+"year": 2012
+},
+"0686_fortheloveofadaughter": {
+"source": "search",
+"year": 2009
+},
+"0687_getouttamyway": {
+"source": "both",
+"year": 2010
+},
+"0688_getthepartystarted": {
+"source": "both",
+"year": 2001
+},
+"0689_gettinoveryou": {
+"source": "both",
+"year": 2010
+},
+"0690_givemeeverything": {
+"source": "search",
+"year": 2011
+},
+"0691_givesyouhell": {
+"source": "both",
+"year": 2008
+},
+"0692_giveyourheartabreakdos": {
+"source": "both",
+"year": 2011
+},
+"0693_gold": {
+"source": "both",
+"year": 2012
+},
+"0695_goodbyegoodbye": {
+"source": "both",
+"year": 2013
+},
+"0696_goodgirlsgobad": {
+"source": "id",
+"year": 2009
+},
+"0697_goodlife": {
+"source": "search",
+"year": 2010
+},
+"0698_goodtime": {
+"source": "both",
+"year": 2012
+},
+"0699_gotmoney": {
+"source": "both",
+"year": 2008
+},
+"0700_gottabesomebody": {
+"source": "both",
+"year": 2008
+},
+"0701_gottabeyou": {
+"source": "both",
+"year": 2011
+},
+"0702_greenlight": {
+"source": "both",
+"year": 2008
+},
+"0704_guitarstringweddingring": {
+"source": "both",
+"year": 2012
+},
+"0705_haditall": {
+"source": "both",
+"year": 2009
+},
+"0706_halcyon": {
+"source": "both",
+"year": 2012
+},
+"0707_halfwaygone": {
+"source": "search",
+"year": 2009
+},
+"0708_haloradioedit": {
+"source": "search",
+"year": 2008
+},
+"0709_hangingon": {
+"source": "both",
+"year": 2012
+},
+"0710_hardjeezy": {
+"source": "both",
+"year": 2009
+},
+"0711_heartheartheartbreak": {
+"source": "both",
+"year": 2009
+},
+"0712_heartless": {
+"source": "both",
+"year": 2008
+},
+"0713_heartofgoldnow": {
+"source": "both",
+"year": 2010
+},
+"0714_hell": {
+"source": "both",
+"year": 2009
+},
+"0715_hellodadalife": {
+"source": "search",
+"year": 2010
+},
+"0716_heroheroine": {
+"source": "search",
+"year": 2006
+},
+"0717_heysoulsister": {
+"source": "both",
+"year": 2009
+},
+"0718_heytheredelilah": {
+"source": "search",
+"year": 2005
+},
+"0719_hipsdontlie": {
+"source": "both",
+"year": 2005
+},
+"0721_holdup": {
+"source": "both",
+"year": 2011
+},
+"0723_hotelroomservice": {
+"source": "both",
+"year": 2009
+},
+"0724_hotmessdj": {
+"source": "both",
+"year": 2009
+},
+"0725_hotncold": {
+"source": "both",
+"year": 2008
+},
+"0726_hotplay": {
+"source": "both",
+"year": 2009
+},
+"0727_howcomeyoudontwantme": {
+"source": "both",
+"year": 2013
+},
+"0728_howyouremindme": {
+"source": "both",
+"year": 2000
+},
+"0729_hurricane": {
+"source": "both",
+"year": 2012
+},
+"0730_hurtssogood": {
+"source": "both",
+"year": 2012
+},
+"0731_icouldntbeyourfriend": {
+"source": "both",
+"year": 2013
+},
+"0732_idontwannabeinlove": {
+"source": "both",
+"year": 2007
+},
+"0733_ifihadyou": {
+"source": "both",
+"year": 2010
+},
+"0734_iftodaywasyourlastday": {
+"source": "both",
+"year": 2008
+},
+"0735_ifuseeamy": {
+"source": "both",
+"year": 2008
+},
+"0736_igotafeeling": {
+"source": "both",
+"year": 2008
+},
+"0737_ihatethispart": {
+"source": "both",
+"year": 2008
+},
+"0738_ihearnoises": {
+"source": "both",
+"year": 2002
+},
+"0739_ikissedagirl": {
+"source": "both",
+"year": 2008
+},
+"0740_ikissedagirljasonnevins": {
+"source": "both",
+"year": 2008
+},
+"0741_iknowyoucare": {
+"source": "both",
+"year": 2012
+},
+"0742_iknowyouwantme2": {
+"source": "search",
+"year": 2007
+},
+"0743_iminloveiwannadoit": {
+"source": "search",
+"year": 2010
+},
+"0744_immabe": {
+"source": "both",
+"year": 2009
+},
+"0745_immabewolf": {
+"source": "both",
+"year": 2010
+},
+"0746_imnotyourhero": {
+"source": "search",
+"year": 2012
+},
+"0747_imreal": {
+"source": "both",
+"year": 2001
+},
+"0748_imyours": {
+"source": "search",
+"year": 2005
+},
+"0749_indestructible2": {
+"source": "search",
+"year": 2010
+},
+"0750_ineedyourlove": {
+"source": "both",
+"year": 2012
+},
+"0751_inlovewithagirl": {
+"source": "both",
+"year": 2008
+},
+"0752_inmyhead": {
+"source": "both",
+"year": 2009
+},
+"0753_inreallife": {
+"source": "both",
+"year": 2011
+},
+"0755_intothenight": {
+"source": "both",
+"year": 2012
+},
+"0756_istillmissyou": {
+"source": "both",
+"year": 2008
+},
+"0758_itgetsbetter": {
+"source": "both",
+"year": 2012
+},
+"0759_itgirljasonnevins": {
+"source": "search",
+"year": 2012
+},
+"0760_iwannarock": {
+"source": "both",
+"year": 2009
+},
+"0761_iwant": {
+"source": "both",
+"year": 2011
+},
+"0762_iwantitthatway": {
+"source": "both",
+"year": 1999
+},
+"0763_iwasafool": {
+"source": "both",
+"year": 2013
+},
+"0764_iwish": {
+"source": "both",
+"year": 2011
+},
+"0765_jimmyiovine": {
+"source": "both",
+"year": 2012
+},
+"0766_justdance": {
+"source": "both",
+"year": 2008
+},
+"0767_justfine": {
+"source": "both",
+"year": 2007
+},
+"0768_keepsgettinbetter": {
+"source": "both",
+"year": 2008
+},
+"0769_killa": {
+"source": null,
+"year": null
+},
+"0770_kingofmycastle": {
+"source": "both",
+"year": 2012
+},
+"0771_kisskissmainversion": {
+"source": "both",
+"year": 2007
+},
+"0772_kissmebackcrytonight": {
+"source": "both",
+"year": 2010
+},
+"0773_kissmethruthephone": {
+"source": "both",
+"year": 2008
+},
+"0774_knockyoudown": {
+"source": "both",
+"year": 2009
+},
+"0775_knockyoudownbimbojones": {
+"source": "both",
+"year": 2009
+},
+"0776_krazy": {
+"source": "both",
+"year": 2007
+},
+"0777_lebump": {
+"source": "both",
+"year": 2012
+},
+"0778_letitrock": {
+"source": "id",
+"year": 2008
+},
+"0779_letitrockfilthy": {
+"source": "both",
+"year": 2008
+},
+"0780_letmebereal": {
+"source": "both",
+"year": 2009
+},
+"0781_lettinggoduttylove": {
+"source": "both",
+"year": 2010
+},
+"0782_lifeafteryou": {
+"source": "both",
+"year": 2009
+},
+"0783_lighton": {
+"source": "both",
+"year": 2008
+},
+"0784_lightweight": {
+"source": "both",
+"year": 2011
+},
+"0785_littleliesnow": {
+"source": "both",
+"year": 2010
+},
+"0786_livelikeweredying": {
+"source": "both",
+"year": 2009
+},
+"0787_liveyourlife": {
+"source": "search",
+"year": 2008
+},
+"0789_livingroom": {
+"source": "both",
+"year": 2002
+},
+"0790_locapeople": {
+"source": "search",
+"year": 2011
+},
+"0791_lollipop": {
+"source": "both",
+"year": 2008
+},
+"0792_lovedrunk": {
+"source": "both",
+"year": 2009
+},
+"0793_lovegame": {
+"source": "both",
+"year": 2008
+},
+"0794_lovegamedave": {
+"source": "both",
+"year": 2009
+},
+"0796_loveinthisclub": {
+"source": "both",
+"year": 2009
+},
+"0797_loveisgone": {
+"source": "both",
+"year": 2010
+},
+"0798_lovelikethis": {
+"source": "both",
+"year": 2007
+},
+"0799_lovesexmagic": {
+"source": "both",
+"year": 2009
+},
+"0800_lovesexmagicjason": {
+"source": "both",
+"year": 2009
+},
+"0801_lovesong": {
+"source": "both",
+"year": 2007
+},
+"0802_lovestoned": {
+"source": "both",
+"year": 2007
+},
+"0803_lovestory": {
+"source": "id",
+"year": 2008
+},
+"0805_lovetheysay": {
+"source": "both",
+"year": 2013
+},
+"0806_mad": {
+"source": "search",
+"year": 2005
+},
+"0807_makemebetter": {
+"source": "both",
+"year": 2007
+},
+"0808_makethemoney": {
+"source": "both",
+"year": 2011
+},
+"0810_memoriesextended": {
+"source": "search",
+"year": 2009
+},
+"0811_miami2ibiza": {
+"source": "search",
+"year": 2010
+},
+"0812_miserybimbo": {
+"source": "search",
+"year": 2010
+},
+"0814_mistake": {
+"source": "both",
+"year": 2011
+},
+"0815_mondaymondaymonday": {
+"source": "search",
+"year": 2002
+},
+"0817_morethanthis": {
+"source": "both",
+"year": 2011
+},
+"0818_mrsaxobeatext": {
+"source": "search",
+"year": 2011
+},
+"0819_myblood": {
+"source": "both",
+"year": 2012
+},
+"0820_mychickbad": {
+"source": "both",
+"year": 2010
+},
+"0821_myfeelingsforyou": {
+"source": "search",
+"year": 2011
+},
+"0823_mylifewouldsuckwithoutyou": {
+"source": "both",
+"year": 2009
+},
+"0824_mylifewouldsuckwithoutyous": {
+"source": "both",
+"year": 2009
+},
+"0825_myloveislikeastar": {
+"source": "both",
+"year": 2011
+},
+"0826_myohmy": {
+"source": "both",
+"year": 2010
+},
+"0827_needyounow": {
+"source": "both",
+"year": 2009
+},
+"0828_neoncathedral": {
+"source": "both",
+"year": 2012
+},
+"0829_nevertoolate": {
+"source": "both",
+"year": 2006
+},
+"0830_nightwatch": {
+"source": "both",
+"year": 2009
+},
+"0831_noair": {
+"source": "id",
+"year": 2007
+},
+"0832_noone": {
+"source": "both",
+"year": 2007
+},
+"0833_northshore": {
+"source": "both",
+"year": 2009
+},
+"0834_nosurprise": {
+"source": "both",
+"year": 2009
+},
+"0835_notetogod": {
+"source": "both",
+"year": 2009
+},
+"0836_notmyselftonight": {
+"source": "both",
+"year": 2010
+},
+"0837_nottonight": {
+"source": "both",
+"year": 2002
+},
+"0838_nowimallmessedup": {
+"source": "both",
+"year": 2013
+},
+"0839_nowyouseeit": {
+"source": "both",
+"year": 2009
+},
+"0840_obsessed": {
+"source": "both",
+"year": 2009
+},
+"0841_obsessedcahill": {
+"source": "both",
+"year": 2009
+},
+"0842_obsessionstatic": {
+"source": "both",
+"year": 2010
+},
+"0843_omgalmighty": {
+"source": "both",
+"year": 2010
+},
+"0844_ondirecting": {
+"source": "both",
+"year": 2009
+},
+"0845_onefoot": {
+"source": "both",
+"year": 2012
+},
+"0846_onelove": {
+"source": "both",
+"year": 2012
+},
+"0847_onestepatatime": {
+"source": "both",
+"year": 2007
+},
+"0848_onething": {
+"source": "both",
+"year": 2011
+},
+"0849_onlyyou": {
+"source": "both",
+"year": 2012
+},
+"0850_onlyyoucanlovemethisway": {
+"source": "both",
+"year": 2009
+},
+"0851_openurmind": {
+"source": "both",
+"year": 2009
+},
+"0852_oursong": {
+"source": "both",
+"year": 2006
+},
+"0853_outonthetown": {
+"source": "both",
+"year": 2012
+},
+"0854_overmyheadcablecar": {
+"source": "both",
+"year": 2005
+},
+"0855_overyou": {
+"source": "both",
+"year": 2006
+},
+"0856_paperbackhead": {
+"source": "both",
+"year": 2009
+},
+"0857_paralyzer": {
+"source": "both",
+"year": 2007
+},
+"0858_peoplearepeople": {
+"source": "both",
+"year": 1984
+},
+"0859_picturesofyou": {
+"source": "both",
+"year": 2007
+},
+"0860_pieceofme": {
+"source": "both",
+"year": 2007
+},
+"0861_pingmebaby": {
+"source": "both",
+"year": 2011
+},
+"0862_pleasedontleaveme": {
+"source": "search",
+"year": 2009
+},
+"0863_pleasedontleavemedigi": {
+"source": "both",
+"year": 2009
+},
+"0864_pleasedontleavememain": {
+"source": "both",
+"year": 2008
+},
+"0865_pocketfulofsunshine": {
+"source": "both",
+"year": 2008
+},
+"0866_pokerfacedave": {
+"source": "both",
+"year": 2010
+},
+"0867_pokerfacedos": {
+"source": "both",
+"year": 2008
+},
+"0868_puton": {
+"source": "both",
+"year": 2008
+},
+"0869_raiseyourweapon": {
+"source": "search",
+"year": 2010
+},
+"0870_ratedr": {
+"source": "both",
+"year": 2011
+},
+"0872_readyfortheweekend": {
+"source": "both",
+"year": 2009
+},
+"0873_readyornot": {
+"source": "both",
+"year": 2012
+},
+"0874_realize": {
+"source": "both",
+"year": 2007
+},
+"0875_redbelt": {
+"source": "both",
+"year": 2009
+},
+"0876_rehab": {
+"source": "both",
+"year": 2007
+},
+"0877_releasemenow": {
+"source": "both",
+"year": 2008
+},
+"0878_replay": {
+"source": "both",
+"year": 2009
+},
+"0879_ridinsoloian": {
+"source": "both",
+"year": 2010
+},
+"0880_righthere": {
+"source": "both",
+"year": 2012
+},
+"0881_rightround": {
+"source": "both",
+"year": 2009
+},
+"0882_rightroundbenny": {
+"source": "both",
+"year": 2009
+},
+"0883_rocksatmywindow": {
+"source": "both",
+"year": 2012
+},
+"0884_rockstar": {
+"source": "both",
+"year": 2005
+},
+"0886_rudeboy": {
+"source": "both",
+"year": 2009
+},
+"0888_russianroulettejump": {
+"source": "search",
+"year": 2009
+},
+"0889_samelove": {
+"source": "both",
+"year": 2012
+},
+"0890_samemistakes": {
+"source": "both",
+"year": 2011
+},
+"0891_savetheworld": {
+"source": "both",
+"year": 2012
+},
+"0892_saveyoutonight": {
+"source": "both",
+"year": 2011
+},
+"0893_say": {
+"source": "both",
+"year": 2007
+},
+"0894_sayheyiloveyou": {
+"source": "both",
+"year": 2008
+},
+"0895_scarymonsters": {
+"source": "search",
+"year": 2011
+},
+"0897_sentimentaltune": {
+"source": "both",
+"year": 2009
+},
+"0898_sexyback": {
+"source": "both",
+"year": 2006
+},
+"0899_sexycani": {
+"source": "both",
+"year": 2008
+},
+"0900_sexychickakon": {
+"source": "both",
+"year": 2009
+},
+"0901_sexydj": {
+"source": "search",
+"year": 2010
+},
+"0902_shakeitradiomix": {
+"source": "both",
+"year": 2007
+},
+"0903_shakethatbubblenow": {
+"source": "both",
+"year": 2010
+},
+"0904_shewolf": {
+"source": "both",
+"year": 2009
+},
+"0905_shocktoyoursystem": {
+"source": "both",
+"year": 2013
+},
+"0906_shutupanddrive": {
+"source": "both",
+"year": 2007
+},
+"0907_skyscraper": {
+"source": "both",
+"year": 2011
+},
+"0908_sober": {
+"source": "both",
+"year": 2008
+},
+"0909_sofineed": {
+"source": "search",
+"year": 2010
+},
+"0910_solo": {
+"source": "search",
+"year": 2009
+},
+"0911_someday": {
+"source": "both",
+"year": 2009
+},
+"0912_somenights": {
+"source": "both",
+"year": 2012
+},
+"0913_somuchlove": {
+"source": "search",
+"year": 2011
+},
+"0914_soobviousnow": {
+"source": "search",
+"year": 2007
+},
+"0915_sosletthemusicplay": {
+"source": "both",
+"year": 2009
+},
+"0916_sowhat": {
+"source": "both",
+"year": 2008
+},
+"0917_spacemanties": {
+"source": "both",
+"year": 2009
+},
+"0918_starstrukk": {
+"source": "search",
+"year": 2008
+},
+"0919_stereolove": {
+"source": "search",
+"year": 2009
+},
+"0920_stopandstare": {
+"source": "both",
+"year": 2005
+},
+"0921_stronger": {
+"source": "both",
+"year": 2007
+},
+"0922_suffocate": {
+"source": "both",
+"year": 2007
+},
+"0923_sunandmoon": {
+"source": "search",
+"year": 2011
+},
+"0924_sunisup": {
+"source": "search",
+"year": 2010
+},
+"0925_sweetdisposition": {
+"source": "both",
+"year": 2008
+},
+"0926_sweetthing": {
+"source": "both",
+"year": 2008
+},
+"0927_swing": {
+"source": "both",
+"year": 2008
+},
+"0928_takeabow": {
+"source": "both",
+"year": 2009
+},
+"0929_takeovercontrolext": {
+"source": "both",
+"year": 2011
+},
+"0930_takeyourtime": {
+"source": "search",
+"year": 1999
+},
+"0931_takeyouthere": {
+"source": "both",
+"year": 2007
+},
+"0932_tattoo": {
+"source": "both",
+"year": 2007
+},
+"0933_teardropsonmyguitar": {
+"source": "search",
+"year": 2005
+},
+"0934_teenagedreamkaskade": {
+"source": "search",
+"year": 2010
+},
+"0936_tequieroacoustic": {
+"source": "id",
+"year": 2007
+},
+"0937_thatsnotmyname": {
+"source": "search",
+"year": 2007
+},
+"0938_thebusiness": {
+"source": "both",
+"year": 2008
+},
+"0939_thecure": {
+"source": "both",
+"year": 2009
+},
+"0940_thehousethatbuiltme": {
+"source": "both",
+"year": 2009
+},
+"0941_theocean": {
+"source": "both",
+"year": 2009
+},
+"0943_thetheayer": {
+"source": "both",
+"year": 2009
+},
+"0945_thewayiareradio": {
+"source": "both",
+"year": 2007
+},
+"0946_thinkingofyou": {
+"source": "both",
+"year": 2008
+},
+"0947_thiskiss": {
+"source": "both",
+"year": 2012
+},
+"0948_thislove": {
+"source": "both",
+"year": 2002
+},
+"0949_throwitinthebag": {
+"source": "both",
+"year": 2009
+},
+"0950_throwyourhandsup": {
+"source": "both",
+"year": 2011
+},
+"0951_thunder": {
+"source": "both",
+"year": 2006
+},
+"0953_tilltheworldends2": {
+"source": "both",
+"year": 2011
+},
+"0954_timeaftertimevan": {
+"source": null,
+"year": null
+},
+"0955_tinylittlebows": {
+"source": "both",
+"year": 2012
+},
+"0956_tonightimgettingoveryou": {
+"source": "both",
+"year": 2012
+},
+"0958_turnmeup": {
+"source": "both",
+"year": 2012
+},
+"0959_turnthisclubaround": {
+"source": null,
+"year": null
+},
+"0960_umbrella": {
+"source": "both",
+"year": 2009
+},
+"0961_unfaithfulfemme": {
+"source": null,
+"year": null
+},
+"0962_usagainsttheworldjason": {
+"source": "both",
+"year": 2009
+},
+"0964_wakingupinvegas": {
+"source": "both",
+"year": 2008
+},
+"0965_wakingupinvegascalvin": {
+"source": "search",
+"year": 2009
+},
+"0966_wakingupinvegascalvinh": {
+"source": "both",
+"year": 2009
+},
+"0967_walkingonadream": {
+"source": "search",
+"year": 2008
+},
+"0968_walltowall": {
+"source": "both",
+"year": 2007
+},
+"0969_webelongtogether": {
+"source": "both",
+"year": 2005
+},
+"0970_whataboutnow": {
+"source": "both",
+"year": 2006
+},
+"0971_whatayawantfromme": {
+"source": "both",
+"year": 2009
+},
+"0972_whatchasay": {
+"source": "both",
+"year": 2009
+},
+"0973_whateverittakes": {
+"source": "both",
+"year": 2007
+},
+"0974_whateveryoulike": {
+"source": "both",
+"year": 2008
+},
+"0975_whathappensinvegas": {
+"source": "search",
+"year": 2011
+},
+"0977_wheelsnow": {
+"source": "both",
+"year": 2009
+},
+"0978_whenigrowup": {
+"source": "both",
+"year": 2008
+},
+"0979_whenlovetakesover": {
+"source": "both",
+"year": 2009
+},
+"0980_whenyouleave": {
+"source": "both",
+"year": 2009
+},
+"0981_whenyouregone": {
+"source": "both",
+"year": 2004
+},
+"0982_whoknewdos": {
+"source": "both",
+"year": 2006
+},
+"0983_whyamitheone": {
+"source": "both",
+"year": 2012
+},
+"0986_winner": {
+"source": "both",
+"year": 2010
+},
+"0987_withyou": {
+"source": "both",
+"year": 2007
+},
+"0988_withyoukovas": {
+"source": "search",
+"year": 2007
+},
+"0989_womanizer": {
+"source": "both",
+"year": 2008
+},
+"0991_worryaboutyounow": {
+"source": "both",
+"year": 2010
+},
+"0992_wrongthinwhiteduke": {
+"source": "both",
+"year": 2009
+},
+"0993_youandidanny": {
+"source": "search",
+"year": 2011
+},
+"0994_youbelongwithme": {
+"source": "both",
+"year": 2008
+},
+"0995_youfoundme": {
+"source": "both",
+"year": 2008
+},
+"0998_youregonnamissthis": {
+"source": "both",
+"year": 2007
+},
+"0999_yourheartisamuscle": {
+"source": "both",
+"year": 2012
+},
+"1000_yourloveismydrug": {
+"source": "both",
+"year": 2009
+},
+"1001_yourloveismydrugdave": {
+"source": "id",
+"year": 2010
+}
+}

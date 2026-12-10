@@ -294,3 +294,150 @@ body {
   color: #b8bec9;
   font: 0.85rem system-ui;
 }
+
+.song-length-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.song-length-key span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.key-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #8b93a1;
+}
+
+.key-line {
+  width: 18px;
+  height: 3px;
+  background: #79b9ff;
+}
+
+.key-band {
+  width: 18px;
+  height: 12px;
+  background: rgba(40, 120, 227, 0.35);
+}
+
+.song-length-readout {
+  min-height: 3em;
+}
+
+.song-length-scroll {
+  overflow-x: auto;
+}
+
+.song-length svg {
+  display: block;
+  width: 100%;
+  min-width: 700px;
+}
+
+.song-length text {
+  fill: #b8bec9;
+  font-size: 14px;
+}
+
+.song-length .grid {
+  stroke: #26292f;
+}
+
+.song-length .band {
+  fill: #2878e3;
+  fill-opacity: 0.35;
+}
+
+.song-length .dot {
+  fill: #8b93a1;
+  fill-opacity: 0.55;
+}
+
+.song-length .median {
+  fill: none;
+  stroke: #79b9ff;
+  stroke-width: 3;
+}
+
+.song-length .median-point {
+  fill: #79b9ff;
+}
+
+.song-length .selected {
+  fill: none;
+  stroke: #fff;
+  stroke-width: 2;
+}
+
+.song-length-note {
+  color: #b8bec9;
+}
+
+.song-length td,
+.song-length th {
+  padding: 4px 12px;
+  text-align: right;
+}
+
+.section-trends-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.section-trends-key button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 10px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.section-trends-key button[aria-pressed="true"] {
+  border-color: #f4f4f5;
+}
+
+.section-trends-key i {
+  width: 14px;
+  height: 14px;
+}
+
+.section-trends-readout {
+  min-height: 3em;
+}
+
+.section-trends-scroll {
+  overflow-x: auto;
+}
+
+.section-trends svg {
+  display: block;
+  width: 100%;
+  min-width: 700px;
+}
+
+.section-trends text {
+  fill: #b8bec9;
+  font-size: 14px;
+}
+
+/* A thin black edge separates stacked sections. */
+.section-trends rect {
+  stroke: #000;
+  stroke-width: 1;
+}
+
+.section-trends-note {
+  color: #b8bec9;
+}
