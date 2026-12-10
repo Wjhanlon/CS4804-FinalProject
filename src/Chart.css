@@ -220,7 +220,7 @@ body {
 }
 
 .comparison-song-label,
-.comparison-axis{
+.comparison-axis {
   display: flex;
   justify-content: space-between;
   gap: 12px;
@@ -269,4 +269,28 @@ body {
   width: 14px;
   height: 14px;
   border-radius: 1px;
+}
+
+.stacked-area-chart {
+  position: static;
+  margin: 20px 0 0;
+  padding: 0;
+}
+
+.stacked-area-chart figcaption {
+  margin-bottom: 8px;
+  font: 600 1rem system-ui;
+}
+
+.stacked-area-chart svg {
+  display: block;
+  width: 100%;
+  height: clamp(90px, 19vh, 220px);
+}
+
+.stacked-area-chart small {
+  display: block;
+  margin-top: 6px;
+  color: #b8bec9;
+  font: 0.85rem system-ui;
 }
