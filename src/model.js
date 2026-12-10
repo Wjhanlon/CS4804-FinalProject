@@ -1,4 +1,5 @@
 import raw from "./data/songs.json";
+import metadataCSV from "./data/metadata.csv?raw";
 
 export const colors = {
   Intro: "#22a447",
@@ -13,6 +14,29 @@ export const colors = {
 };
 
 export const types = Object.keys(colors);
+
+function parseCSV(csv) {
+  const [headerLine, ...lines] = csv.trim().split(/\r?\n/);
+  const headers = headerLine.split(",").map(h => h.trim());
+
+  return lines.map(line => {
+    const values = line.match(/("(?:[^"]|"")*"|[^,]*)(,|$)/g)
+      .map(value => value.replace(/,$/, "").replace(/^"|"$/g, "").replace(/""/g, '"'));
+
+    return Object.fromEntries(
+      headers.map((header, i) => [header, values[i]?.trim() ?? ""])
+    );
+  });
+}
+
+const metadata = parseCSV(metadataCSV);
+
+const metadataByFile = new Map(
+  metadata.map(row => [
+    row.File.replace(/\.[^.]+$/, "").toLowerCase(),
+    row
+  ])
+);
 
 export function classify(label) {
   const key = label
@@ -59,7 +83,21 @@ export const songs = raw
       );
     });
 
-    return { ...song, sections, tiles };
+    const meta = metadataByFile.get(song.id.toLowerCase()) ?? {};
+
+    return {
+      ...song,
+      genre: meta.Genre,
+      release: meta.Release,
+      bpm: Number(meta.BPM) || null,
+      duration: song.end,
+      ratioBarsIn4: Number(meta["Ratio Bars in 4"]) || null,
+      timeSignature: meta["Time Signature"],
+      musicBrainzId: meta["MusicBrainz Id"],
+      acoustidId: meta["Acoustid Id"],
+      sections,
+      tiles,
+    };
   })
   .sort((a, b) => a.title.localeCompare(b.title));
 
@@ -70,6 +108,52 @@ export const bins = Array.from({ length: 100 }, (_, i) => {
   const type = types.reduce((a, b) => (counts[a] >= counts[b] ? a : b));
   return { ...counts, type, label: type };
 });
+
+const MIN_GENRE_SONGS = 30;
+
+export const genres = [
+  ...new Set(
+    songs
+      .filter((song) =>
+        songs.filter((s) => s.genre === song.genre).length >= MIN_GENRE_SONGS
+      )
+      .map((song) => song.genre)
+      .filter(Boolean)
+  ),
+].sort();
+
+// Song duration ranges used by the genre comparison chart.
+export const durationBuckets = [
+  { id: "under2", label: "Under 2 min", color: "#79b9ff", min: 0, max: 120 },
+  { id: "2to3", label: "2–3 min", color: "#2878e3", min: 120, max: 180 },
+  { id: "3to4", label: "3–4 min", color: "#22a447", min: 180, max: 240 },
+  { id: "4to5", label: "4–5 min", color: "#f2ca27", min: 240, max: 300 },
+  { id: "over5", label: "Over 5 min", color: "#f58220", min: 300, max: Infinity },
+];
+
+// Count songs in each duration range for every genre.
+export const durationDistributions = durationBuckets.map((bucket) => ({
+  ...bucket,
+  genres: Object.fromEntries(
+    genres.map((genre) => [
+      genre,
+      songs.filter(
+        (song) =>
+          song.genre === genre &&
+          Number.isFinite(song.duration) &&
+          song.duration >= bucket.min &&
+          song.duration < bucket.max
+      ).length,
+    ])
+  ),
+  total: songs.filter(
+    (song) =>
+      Number.isFinite(song.duration) &&
+      song.duration >= bucket.min &&
+      song.duration < bucket.max &&
+      genres.includes(song.genre)
+  ).length,
+}));
 
 export const instances = songs.flatMap((song) =>
   song.sections.map((section) => ({ ...section, song })),

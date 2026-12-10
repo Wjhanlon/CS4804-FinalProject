@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import { bins, colors } from "../model";
 import Tiles from "./Tiles";
+import StackedAreaChart from "./StackedAreaChart";
 
 const chapters = ["Overview", "Intro", "Verse", "Chorus", "Bridge", "Outro"];
 
@@ -52,6 +53,8 @@ export default function Overview() {
             </span>
           ))}
         </div>
+
+        <StackedAreaChart active={highlight} />
       </div>
 
       <div className="overview-chapters">
