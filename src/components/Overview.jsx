@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import { bins, colors } from "../model";
 import Tiles from "./Tiles";
+import SectionStats, { OverviewStats } from "./SectionStats";
 import StackedAreaChart from "./StackedAreaChart";
 
 const chapters = ["Overview", "Intro", "Verse", "Chorus", "Bridge", "Outro"];
@@ -69,7 +70,7 @@ export default function Overview() {
             {type === "Overview" ? (
               <>
                 <h2>Overview</h2>
-                <p>placeholder</p>
+                <OverviewStats />
                 <p>Scroll to explore one section at a time.</p>
               </>
             ) : (
@@ -82,7 +83,7 @@ export default function Overview() {
                   />
                   {type}
                 </h2>
-                <p>Placeholder text for the {type.toLowerCase()} section.</p>
+                <SectionStats type={type} />
               </>
             )}
           </article>
