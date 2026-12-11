@@ -112,7 +112,7 @@ export default function CompareTempo() {
         CHART_TOP + distributions.length * ROW_HEIGHT;
 
     const ticks = xScale.ticks(8);
-    
+
     const colorPalette = [
         sectionColors.Verse,        // Red
         sectionColors.Chorus,       // Blue
@@ -147,7 +147,7 @@ export default function CompareTempo() {
             <h2>Tempo Distribution by Genre</h2>
 
             <p>
-                Compare the distribution of song tempos across some of the larger genres.
+                Compare the distribution of song tempos across genres.
                 Each curve represents the density of songs at different BPM values.
                 Hover over a curve for its median tempo and song count.
             </p>
@@ -314,6 +314,10 @@ export default function CompareTempo() {
                     </div>
                 )}
             </div>
+
+        <p className="tempo-distribution-note">
+            The distribution is only shown for genres with at least 30 songs.
+        </p>
         </section>
     );
 }

@@ -580,3 +580,7 @@ body {
 .project-intro + #overview .overview {
   padding-top: clamp(24px, 4vh, 48px);
 }
+
+.tempo-distribution-note {
+  color: #b8bec9;
+}
