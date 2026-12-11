@@ -18,7 +18,7 @@ function repeatsText({ count, song, others }) {
 export function OverviewStats() {
   const stats = overallStats();
   return (
-    <dl className="stats">
+    <dl className="stats overview-stats">
       <div>
         <dt>Songs in the dataset</dt>
         <dd>{stats.songs}</dd>

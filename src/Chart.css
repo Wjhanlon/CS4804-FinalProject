@@ -216,37 +216,39 @@ body {
 }
 
 .song-picker-controls {
-    display: flex;
-    align-items: center;
-    gap: 6px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
 }
 
 .song-picker-controls select {
-    flex: 1;
-    min-width: 0;
+  flex: 1;
+  min-width: 0;
 }
 
 .randomize-button {
-    flex-shrink: 0;
-    width: 34px;
-    height: 34px;
-    padding: 0;
-    border: 1px solid var(--border-color, #ccc);
-    border-radius: 6px;
-    background: transparent;
-    color: inherit;
-    font-size: 22px;
-    line-height: 1;
-    cursor: pointer;
-    transition: background 0.15s, transform 0.15s;
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: 1px solid var(--border-color, #ccc);
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+  transition:
+    background 0.15s,
+    transform 0.15s;
 }
 
 .randomize-button:hover {
-    background: rgba(128, 128, 128, 0.15);
+  background: rgba(128, 128, 128, 0.15);
 }
 
 .randomize-button:active {
-    transform: rotate(45deg);
+  transform: rotate(45deg);
 }
 
 .comparison-row {
@@ -536,7 +538,7 @@ body {
   text-decoration: none;
 }
 
-.site-nav-links{
+.site-nav-links {
   display: flex;
   flex-wrap: wrap;
   gap: 20px;
@@ -546,6 +548,15 @@ body {
   color: #79b9ff;
 }
 
-.nav-section{
+.nav-section {
   scroll-margin-top: 80px;
+}
+
+.overview-stats {
+  grid-template-columns: repeat(2, max-content);
+  gap: 16px 48px;
+}
+
+.overview-stats dt {
+  min-height: 0;
 }
