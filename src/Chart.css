@@ -542,8 +542,18 @@ body {
   gap: 20px;
 }
 
+.site-nav-links a {
+  text-decoration: none;
+  color: #FFFFFF;
+}
+
 .site-nav a:hover {
-  color: #79b9ff;
+  text-decoration: underline;
+  color: #FFFFFF;
+}
+
+.site-nav a:visited {
+  color: #FFFFFF;
 }
 
 .nav-section {
