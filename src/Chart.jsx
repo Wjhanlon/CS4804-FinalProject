@@ -8,12 +8,21 @@ import SectionTrends from "./components/SectionTrends.jsx";
 
 export default function Chart() {
   return (
-    <main>
-      <Overview />
-      <CompareGenres />
-      <CompareSongs />
-      <SongLength />
-      <SectionTrends />
+      <main id="top">
+        <nav className="site-nav" aria-label="Main navigation">
+          <div className="site-nav-links">
+            <a href="#overview">Overview</a>
+            <a href="#tempo">Tempo</a>
+            <a href="#compare">Compare songs</a>
+            <a href="#song-length">Song length</a>
+            <a href="#section-trends">Section trends</a>
+          </div>
+        </nav>
+      <div className="nav-section" id="overview"><Overview /></div>
+      <div className="nav-section" id="tempo"><CompareGenres /></div>
+      <div className="nav-section" id="compare"><CompareSongs /></div>
+      <div className="nav-section" id="song-length"><SongLength /></div>
+      <div className="nav-section" id="section-trends"><SectionTrends /></div>
     </main>
   );
 }
