@@ -32,6 +32,13 @@ export default function Chart() {
           >
             Process Journal
           </a>
+          <a
+            href="https://youtu.be/YCgKaSXwPUg"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Screencast
+          </a>
         </div>
       </nav>
       <header className="project-intro">

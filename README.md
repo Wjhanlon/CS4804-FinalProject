@@ -7,7 +7,7 @@ Jack Hagerty, William Hanlon, Cole Lentini, and John Perveiler
 
 Project Website: [https://songstructurevisualizer.onrender.com/](https://songstructurevisualizer.onrender.com/)
 
-Screen Cast
+Screen Cast: [https://youtu.be/YCgKaSXwPUg](https://youtu.be/YCgKaSXwPUg)
 
 Process Book PDF: [Process Book](public/DataVisFinalProcessBook.pdf)
 
