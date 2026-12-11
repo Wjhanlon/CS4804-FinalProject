@@ -558,3 +558,15 @@ body {
 .overview-stats dt {
   min-height: 0;
 }
+
+.project-intro {
+  margin: clamp(32px, 5vh, 64px) 4vw 0;
+  max-width: 65ch;
+  font:
+    400 clamp(18px, 1.2vw, 22px) / 1.5 system-ui,
+    sans-serif;
+}
+
+.project-intro + #overview .overview {
+  padding-top: clamp(24px, 4vh, 48px);
+}

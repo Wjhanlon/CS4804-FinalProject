@@ -18,8 +18,30 @@ export default function Chart() {
           <a href="#section-lengths">Section lengths</a>
           <a href="#section-trends">Section trends</a>
           <a href="#tempo">Tempo</a>
+          <a
+            href="https://github.com/urinieto/harmonixset"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Dataset
+          </a>
+          <a aria-disabled="true">Process Journal</a>
         </div>
       </nav>
+      <header className="project-intro">
+        <h1>How does song structure vary across 912 songs?</h1>
+        <p>
+          We used section annotations from the Harmonix Set to find out where
+          verses, choruses, and bridges typically occur and how much of a song
+          each section takes up. We compared songs by percentage of runtime so
+          that their beginnings, midpoints, and endings line up even when their
+          lengths differ. The overview shows which sections are most common at
+          each point and how much variation there is across the collection. You
+          can also compare two songs directly, explore differences in tempo
+          across genres, and see how song length and structure vary by release
+          year.
+        </p>
+      </header>
       <div className="nav-section" id="overview">
         <Overview />
       </div>
