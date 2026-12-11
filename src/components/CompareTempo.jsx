@@ -1,7 +1,7 @@
 
 import React, { useState } from "react";
 import { scaleLinear, area, curveBasis } from "d3";
-import { genres, songs } from "../model";
+import { colors as sectionColors, genres, songs } from "../model";
 
 const CHART_WIDTH = 1100;
 const CHART_LEFT = 150;
@@ -13,21 +13,6 @@ const ROW_HEIGHT = 75;
 const RIDGE_HEIGHT = 65;
 const BANDWIDTH = 5;
 const SAMPLE_COUNT = 120;
-
-const genreColors = [
-    "#2878e3",
-    "#22a447",
-    "#f58220",
-    "#d83a40",
-    "#9b59b6",
-    "#16a6a1",
-    "#e0a526",
-    "#64748b",
-    "#db7093",
-    "#708238",
-    "#795548",
-    "#5c6bc0",
-];
 
 function gaussianKernel(distance) {
     return Math.exp(-0.5 * distance * distance);
@@ -127,11 +112,23 @@ export default function CompareTempo() {
         CHART_TOP + distributions.length * ROW_HEIGHT;
 
     const ticks = xScale.ticks(8);
+    
+    const colorPalette = [
+        sectionColors.Verse,        // Red
+        sectionColors.Chorus,       // Blue
+        sectionColors.Intro,        // Green
+        sectionColors.Bridge,       // Orange
+        sectionColors.Instrumental, // Yellow
+        sectionColors.Prechorus,    // Light blue
+        sectionColors.Postchorus,   // Dark blue
+        sectionColors.Outro,        // Gray
+        sectionColors.Other,        // Dark gray
+    ];
 
-    const colors = Object.fromEntries(
+    const genreColors = Object.fromEntries(
         genres.map((genre, index) => [
             genre,
-            genreColors[index % genreColors.length],
+            colorPalette[index % colorPalette.length],
         ])
     );
 
@@ -150,7 +147,7 @@ export default function CompareTempo() {
             <h2>Tempo Distribution by Genre</h2>
 
             <p>
-                Compare the distribution of song tempos across genres.
+                Compare the distribution of song tempos across some of the larger genres.
                 Each curve represents the density of songs at different BPM values.
                 Hover over a curve for its median tempo and song count.
             </p>
@@ -234,9 +231,9 @@ export default function CompareTempo() {
 
                                 <path
                                     d={path}
-                                    fill={colors[genre.genre]}
+                                    fill={genreColors[genre.genre]}
                                     fillOpacity={0.55}
-                                    stroke={colors[genre.genre]}
+                                    stroke={genreColors[genre.genre]}
                                     strokeWidth="1.8"
                                     style={{ cursor: "pointer" }}
                                     onMouseEnter={(event) => {
