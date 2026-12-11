@@ -18,9 +18,8 @@ body {
 }
 
 .tiles {
-  display: grid;
-  grid-template-columns: repeat(100, minmax(0, 1fr));
-  gap: 1px;
+  display: block;
+  width: 100%;
   height: 34px;
 }
 
