@@ -25,7 +25,13 @@ export default function Chart() {
           >
             Dataset
           </a>
-          <a aria-disabled="true">Process Journal</a>
+          <a
+            href="./DataVisFinalProcessBook.pdf"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Process Journal
+          </a>
         </div>
       </nav>
       <header className="project-intro">
